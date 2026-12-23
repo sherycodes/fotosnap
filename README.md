@@ -2,8 +2,6 @@
 
 A full-stack Instagram-style photo sharing app. Share posts and 24-hour stories, like, comment, bookmark and follow people.
 
-**Live demo:** https://fotosnap.vercel.app
-
 ## Features
 
 - Email and password sign-up and login
